@@ -1,12 +1,13 @@
 USE [MosaiqAdmin]
 GO
 
-/****** Object:  StoredProcedure [dbo].[sp_Visits_Databook]    Script Date: 9/24/2026 1:58:45 PM ******/
+/****** Object:  StoredProcedure [dbo].[sp_Visits_Databook]    Script Date: 12/14/2026 10:53:07 PM ******/
 SET ANSI_NULLS ON
 GO
 
 SET QUOTED_IDENTIFIER ON
 GO
+
 
 
 CREATE PROCEDURE [dbo].[sp_Visits_Databook]
@@ -196,3 +197,6 @@ select count(*) from dbo.Visits_Databook_dtls_fiscal_year_LOCKED
 /*** Close the query window so that the table name and fiscal year variable values are not retained ***/
 
 END
+GO
+
+
